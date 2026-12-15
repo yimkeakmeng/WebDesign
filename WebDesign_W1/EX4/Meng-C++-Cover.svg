@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+  <rect width="500" height="700" rx="24" fill="#153f73"/>
+  <rect x="36" y="36" width="428" height="628" rx="16" fill="#eff7ff" stroke="#65a7dd" stroke-width="10"/>
+  <circle cx="250" cy="300" r="170" fill="#65a7dd"/>
+  <text x="250" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="220" font-weight="700" fill="#153f73">C++</text>
+  <text x="250" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#153f73">BEGINNERS</text>
+  <text x="250" y="615" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#153f73">MENG BOOK SHOP</text>
+</svg>
