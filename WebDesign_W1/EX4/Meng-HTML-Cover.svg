@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+  <rect width="500" height="700" rx="24" fill="#5f2c82"/>
+  <rect x="36" y="36" width="428" height="628" rx="16" fill="#ffb347"/>
+  <polygon points="250,105 360,440 250,560 140,440" fill="#e64b36"/>
+  <polygon points="250,105 250,560 360,440" fill="#bf3428" opacity=".7"/>
+  <text x="250" y="210" text-anchor="middle" font-family="Arial,sans-serif" font-size="70" font-weight="700" fill="#ffffff">&lt;/&gt;</text>
+  <text x="250" y="610" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#5f2c82">HTML</text>
+  <text x="250" y="650" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#5f2c82">MENG BOOK SHOP</text>
+</svg>
